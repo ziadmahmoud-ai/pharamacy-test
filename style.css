@@ -1,0 +1,35 @@
+<!-- product.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cerave - Moisturiser Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>ElKhodary Pharmacy</h1>
+  <a href="index.html" class="back-link">← Back to Home</a>
+</header>
+
+<main class="product-detail">
+  <img src="images/cerave.jpg" alt="Cerave PM Lotion">
+  <h2>Cerave - PM Facial Moisturising Lotion</h2>
+  <h3>Price: EGP 529.00</h3>
+  <p>
+    An Ultra Lightweight Facial Moisturising Lotion Specifically Formulated To Moisturise Sensitive Skin That Is Normal To Dry.  
+    Utilises Patented MVE® Delivery Technology To Help Replenish Ceramides And Deliver Long-Lasting Hydration.  
+    • Oil-free  
+    • Fragrance-free  
+    • Developed with dermatologists
+  </p>
+  <p>📞 Contact Us: <strong>1009</strong></p>
+</main>
+
+<footer>
+  <p>&copy; 2024 ElKhodary Pharmacy</p>
+</footer>
+
+</body>
+</html>
